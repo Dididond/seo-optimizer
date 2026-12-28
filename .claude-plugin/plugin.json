@@ -1,0 +1,10 @@
+{
+  "name": "seo-optimizer",
+  "version": "1.0.0",
+  "description": "Audit, fix and verify SEO in a codebase or on a live site, with scripts that need no packages.",
+  "author": { "name": "Dididond" },
+  "homepage": "https://github.com/Dididond/seo-optimizer",
+  "repository": "https://github.com/Dididond/seo-optimizer",
+  "license": "MIT",
+  "keywords": ["seo", "technical-seo", "structured-data", "core-web-vitals", "ai-search", "hreflang"]
+}

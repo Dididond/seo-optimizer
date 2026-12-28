@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "{{NAME}}",
+  "applicationCategory": "{{CATEGORY}}",
+  "operatingSystem": "{{OPERATING_SYSTEM}}",
+  "offers": {
+    "@type": "Offer",
+    "price": "{{PRICE}}",
+    "priceCurrency": "{{CURRENCY_CODE}}"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "{{RATING}}",
+    "ratingCount": "{{COUNT}}"
+  }
+}

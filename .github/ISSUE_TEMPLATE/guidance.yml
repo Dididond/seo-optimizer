@@ -1,0 +1,15 @@
+name: Outdated or wrong guidance
+description: Search engines changed something, or the advice is wrong
+labels: [guidance]
+body:
+  - type: input
+    attributes:
+      label: File and section
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What should it say, and what is the source
+      description: Link to official documentation, or to a test that others can repeat.
+    validations:
+      required: true

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: diagnoses-blocked-pricing-page
+expected_outcome: |
+  Finds both the robots.txt block and the leftover noindex, and explains that the block hides the noindex.
+context:
+  scaffold_script: place-files.sh

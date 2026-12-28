@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+
+# old campaign pages
+User-agent: Googlebot
+Disallow: /pric

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: explains-faq-schema-is-retired
+expected_outcome: |
+  Says before anything else that Google no longer shows FAQ rich results, and suggests something that still works.

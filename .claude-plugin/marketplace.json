@@ -1,0 +1,13 @@
+{
+  "name": "seo-optimizer",
+  "description": "The SEO Optimizer skill for AI agents",
+  "owner": { "name": "Dididond" },
+  "plugins": [
+    {
+      "name": "seo-optimizer",
+      "source": "./",
+      "description": "Audit, fix and verify SEO in a codebase or on a live site, with scripts that need no packages.",
+      "category": "marketing"
+    }
+  ]
+}

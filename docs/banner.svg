@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="SEO Optimizer: audit, fix, verify. An agent skill.">
+  <rect width="1200" height="340" rx="18" fill="#10231c"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f3efe2">
+    <text x="64" y="150" font-size="80">SEO Optimizer</text>
+  </g>
+  <g font-family="ui-monospace, Consolas, Menlo, monospace" font-size="23">
+    <text x="67" y="203" fill="#a9bfb2">An agent skill that audits, fixes and verifies.</text>
+    <text x="67" y="272" fill="#f2b84b">$ python scripts/audit.py ./dist</text>
+  </g>
+  <g transform="translate(792 62)" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="18">
+    <rect width="344" height="216" rx="10" fill="#f3efe2"/>
+    <g fill="#10231c">
+      <text x="62" y="52">/pricing</text><text x="62" y="96">/blog/launch</text>
+      <text x="62" y="140">/docs</text><text x="62" y="184">/about</text>
+    </g>
+    <g fill="#5d6f65" text-anchor="end">
+      <text x="320" y="52">noindex</text><text x="320" y="96">404 link</text>
+      <text x="320" y="140">no title</text><text x="320" y="184">ok</text>
+    </g>
+    <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 40l12 12m0-12l-12 12M28 84l12 12m0-12l-12 12M28 128l12 12m0-12l-12 12" stroke="#c2452d"/>
+      <path d="M26 179l6 7 11-14" stroke="#2d7d5a"/>
+    </g>
+  </g>
+</svg>

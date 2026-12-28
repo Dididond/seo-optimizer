@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "{{NAME}}",
+  "description": "{{DESCRIPTION}}",
+  "thumbnailUrl": [
+    "{{THUMBNAIL_URL}}"
+  ],
+  "uploadDate": "{{DATE}}",
+  "duration": "{{ISO_8601_DURATION}}",
+  "contentUrl": "{{VIDEO_FILE_URL}}"
+}
